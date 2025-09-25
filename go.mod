@@ -2,7 +2,7 @@ module pss-counter-be
 
 go 1.25.1
 
-require github.com/ondrejsika/counter v0.11.0
+require github.com/ondrejsika/counter v0.12.0
 
 require (
 	github.com/beorn7/perks v1.0.1 // indirect
