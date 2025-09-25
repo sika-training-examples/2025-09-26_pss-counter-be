@@ -16,3 +16,7 @@
 *.local.yaml
 *.local.json
 *.local.txt
+
+# Project
+/pss-counter-be
+/pss-counter-be.exe
