@@ -7,6 +7,7 @@ import (
 )
 
 func main() {
+	os.Setenv("PORT", "8000")
 	os.Setenv("EXTRA_TEXT", "PSS")
 	cmd.Execute()
 }
