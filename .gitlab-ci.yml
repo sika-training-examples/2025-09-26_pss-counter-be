@@ -5,5 +5,5 @@ include:
 variables:
   ARGOCD_APPS_PROJECT_ID: 731
   ARGOCD_APPS_BRANCH: master
-  IMAGE_VALUES_FILE_DEV: pss_counter_be.dev.image.values.yml
-  IMAGE_VALUES_FILE_PROD: pss_counter_be.prod.image.values.yml
+  IMAGE_VALUES_FILE_DEV: pss_counter_be.dev.image.values.yaml
+  IMAGE_VALUES_FILE_PROD: pss_counter_be.prod.image.values.yaml
